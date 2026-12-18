@@ -1,0 +1,94 @@
+.atlas{
+  --ink0:light-dark(#175fa7,#95c9ff);--ink1:light-dark(#007561,#5cdfc5);
+  --ink2:light-dark(#6549a6,#c7b2ff);--ink3:light-dark(#ab471b,#ffa785);
+  --subtle:color-mix(in srgb,var(--text) 67%,var(--background));
+  font-variant-numeric:tabular-nums; padding-bottom:32px; min-width:0
+}
+.atlas .at-body{font-size:14px;line-height:1.55;min-width:0;max-width:100%;width:100%}
+.atlas :is(.at-body,.at-filters) button,.atlas .at-top{
+  cursor:pointer;color:inherit;border:0;background:none;padding:0;font:inherit
+}
+.atlas .at-body button:disabled{cursor:default;opacity:.6}
+.atlas .at-body button:hover:enabled,.atlas .at-body a:hover{text-decoration:underline;text-underline-offset:3px}
+.atlas .at-body a{color:var(--ink0);text-decoration:none}
+.atlas .at-filters,.atlas .at-tools,.atlas .at-chips{
+  display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:14px
+}
+.atlas .at-filters{margin:12px 0 20px;position:sticky;top:0;background:var(--background);z-index:4;padding:10px 0}
+.atlas .at-filters input{min-width:210px;flex:1}
+.atlas .at-filters :is(select,input),.atlas .at-tools select,.atlas button:is(.at-btn,.at-export,.at-top),.atlas .at-chips button{
+  font:inherit;border:1px solid var(--border-strong);background:var(--control);border-radius:10px;
+  color:var(--text);padding:8px 12px;min-height:38px;max-width:100%
+}
+.atlas select{cursor:pointer}
+.atlas button.at-export{background:var(--ink0);color:var(--background);border-color:transparent;font-weight:600}
+.atlas button:is(.at-top,.at-btn):hover{background:var(--muted)}
+.atlas .at-body button.at-link,.atlas .at-chips button{color:var(--ink0)}
+.atlas .at-tools{justify-content:space-between;color:var(--subtle);margin:8px 0 14px}
+.atlas .at-tools .at-tools{margin:0}
+.atlas .at-tools strong{color:var(--text)}
+.atlas .at-pair{display:flex;gap:4px;padding:3px;border-radius:10px;background:var(--muted)}
+.atlas .at-pair button{padding:5px 16px;border-radius:8px}
+.atlas .at-pair button[aria-pressed=true]{background:var(--control);box-shadow:0 1px 3px #0002;color:var(--ink0);font-weight:600}
+.atlas .at-coverage{display:grid;grid-template-columns:minmax(260px,1fr) 2fr;gap:clamp(16px,4vw,70px);align-items:center}
+.atlas .at-hero{padding:20px 26px;border-radius:15px;background:linear-gradient(120deg,#102f50,#124963);color:white}
+.atlas .at-hero small{font-size:13px;color:#cbdfef}
+.atlas .at-number{font-size:clamp(46px,4.5vw,68px);font-weight:650;line-height:1.2;letter-spacing:-2px;margin-top:6px}
+.atlas .at-number span{font-size:17px;letter-spacing:0}
+.atlas .at-years{display:flex;gap:8px 24px;margin:12px 0;flex-wrap:wrap}
+.atlas .at-years span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px;background:#90c4ff}
+.atlas .at-years span+span:before{background:#52dfc6}
+.atlas .at-row{display:grid;grid-template-columns:68px 1fr 1fr 48px;gap:4%;text-align:right;align-items:center;min-height:39px}
+.atlas .at-row>:first-child{text-align:left;font-weight:600}
+.atlas .at-row:first-child{color:var(--subtle);font-size:13px}
+.atlas .at-row button.at-cell{display:grid;grid-template-columns:1fr 34px;align-items:center;gap:5px;text-align:right}
+.atlas .at-cell span,.atlas .at-cell i{display:block;height:13px;border-radius:4px;background:var(--muted)}
+.atlas .at-cell.y0 i{background:#589ae6}
+.atlas .at-cell.y1 i{background:#12ab94}
+.atlas .at-scroll{overflow:auto;max-width:100%;margin:6px 0 14px}
+.atlas .at-body table{width:100%;border-collapse:separate;border-spacing:3px;font-size:13px;white-space:nowrap}
+.atlas .at-body :is(th,td){text-align:right;padding:0;font-weight:400}
+.atlas .at-body thead th{padding:6px 4px;color:var(--subtle)}
+.atlas .at-body th:first-child{text-align:left;padding-right:8px}
+.atlas .at-body button.at-heat{width:100%;text-align:right;padding:5px 8px;min-width:44px;border-radius:5px;
+  background:color-mix(in srgb,#155da2 var(--pct),var(--muted))}
+.atlas .at-heat:enabled:hover{outline:2px solid var(--ink0)}
+.atlas .at-note,.atlas .at-record p{color:var(--subtle);line-height:1.8;font-size:13px}
+.atlas .at-cloud{display:flex;justify-content:center;gap:8px 16px;flex-wrap:wrap;align-items:baseline;margin:22px auto}
+.atlas .at-cloud button{line-height:1.28;font-weight:650;overflow-wrap:anywhere;transition:transform .18s}
+.atlas .at-cloud button:hover{transform:translateY(-2px)}
+.atlas .at-cloud sup{font-size:11px;margin-left:3px;font-weight:500}
+.atlas .at-body table.at-trend{border-spacing:0;font-size:14px}
+.atlas .at-body .at-trend :is(td,th){border-bottom:1px solid var(--border);padding:9px}
+.atlas .at-trend th:last-child{text-align:center}
+.atlas .at-trend small{display:inline-block;width:76px;text-align:right;color:var(--subtle);font-size:13px}
+.atlas .at-diverge{min-width:130px;height:12px;position:relative;background:linear-gradient(to right,transparent 49.8%,var(--secondary) 49.8% 50.2%,transparent 50.2%)}
+.atlas .at-diverge i{position:absolute;top:0;height:100%;border-radius:3px}
+.atlas .at-target{scroll-margin-top:158px}
+.atlas .at-record{display:grid;grid-template-columns:152px 1fr 82px;gap:18px;align-items:start;border-top:1px solid var(--border);padding:16px 0}
+.atlas .at-record small{display:block;margin-top:4px;color:var(--subtle)}
+.atlas .at-record summary{cursor:pointer;font-size:15px;font-weight:550}
+.atlas .at-record details{overflow-wrap:anywhere;min-width:0}
+.atlas .at-record a{text-align:right}
+.atlas .at-sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:8px;margin:12px 0 20px}
+.atlas .at-sources a{background:var(--muted);border-radius:8px;padding:12px}
+.atlas .at-top{margin-top:20px}
+@media(max-width:950px){
+  .atlas .at-filters{position:static}
+  .atlas .at-coverage{grid-template-columns:1fr}
+  .atlas .at-target{scroll-margin-top:95px}
+  .atlas .at-record{grid-template-columns:1fr auto;gap:8px}
+  .atlas .at-record details{grid-column:1/-1;grid-row:2}
+  .atlas .at-record small{display:inline;margin-left:10px}
+  .atlas .at-row{grid-template-columns:55px 1fr 1fr 36px;gap:2%;font-size:12px}
+  .atlas .at-row button.at-cell{grid-template-columns:1fr 26px}
+  .atlas .at-filters select{flex:1 0 42%;max-width:49%}
+  .atlas .at-filters input{flex-basis:100%}
+}
+.atlas .at-scroll th:first-child{position:sticky;left:0;z-index:1;background:var(--data-card-background,var(--background))}
+@media(max-width:650px){
+  .atlas .at-body .at-scroll th:first-child{min-width:100px;max-width:108px;white-space:normal;overflow-wrap:anywhere}
+  .atlas .at-scroll th:first-child button{text-align:left}
+  .atlas .at-scroll:before{content:"左右滑动查看全部列 →";font-size:12px;color:var(--subtle);display:block;margin-bottom:6px}
+}
+@media print{.atlas .at-filters,.atlas .at-top{display:none}}
