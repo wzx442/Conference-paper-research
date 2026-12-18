@@ -1,6 +1,6 @@
 # 四大安全顶会近两年论文调研
 
-本项目面向导师汇报和后续论文选题，覆盖 2025–2026 年 CCS、NDSS、IEEE S&P、USENIX Security。
+本项目覆盖 2025–2026 年 CCS、NDSS、IEEE S&P、USENIX Security。
 
 ## 目录
 
