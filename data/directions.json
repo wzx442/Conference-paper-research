@@ -1,0 +1,12 @@
+[
+  {"id":"ai_agent","name":"AI / LLM / Agent 安全","color":"#7c3aed","keywords":["LLM","large language model","agent","prompt injection","RAG","jailbreak","model"],"questions":["如何约束智能体工具调用与权限边界？","如何评估越狱、提示注入和数据泄漏？","如何保障模型供应链和训练数据来源？"]},
+  {"id":"software","name":"软件与程序分析","color":"#2563eb","keywords":["fuzz","static analysis","dynamic analysis","binary","compiler","vulnerability","program"],"questions":["如何提升复杂软件的漏洞发现和修复效率？","如何把 LLM 与程序分析结合并保持可验证性？"]},
+  {"id":"supply_chain","name":"软件 / AI 供应链","color":"#0891b2","keywords":["SBOM","supply chain","package","dependency","provenance","backdoor"],"questions":["如何建立可验证的组件、模型和数据溯源？","如何在生态系统级别量化供应链风险？"]},
+  {"id":"systems","name":"系统、内核与云安全","color":"#0f766e","keywords":["kernel","cloud","VM","container","sandbox","memory","OS"],"questions":["如何降低云原生和系统软件的攻击面？","如何构建可观测、可隔离的系统边界？"]},
+  {"id":"network_web","name":"网络、Web 与移动安全","color":"#ea580c","keywords":["web","network","browser","mobile","DNS","HTTP","phishing"],"questions":["如何应对复杂 Web 生态和浏览器攻击链？","如何在真实网络环境中持续测量风险？"]},
+  {"id":"privacy","name":"隐私与可用安全","color":"#db2777","keywords":["privacy","differential privacy","usability","human","authentication","passkey"],"questions":["如何在隐私保护与系统可用性之间取得平衡？","如何理解用户行为、恢复流程和长期隐私风险？"]},
+  {"id":"crypto","name":"密码学、FHE / MPC / ZK","color":"#ca8a04","keywords":["cryptography","FHE","MPC","ZK","zero knowledge","PQC","credential"],"questions":["如何让先进密码协议在真实系统中可部署？","如何处理后量子迁移和协议组合风险？"]},
+  {"id":"hardware","name":"硬件、侧信道与机密计算","color":"#b45309","keywords":["GPU","side channel","TEE","SGX","SEV","hardware","confidential"],"questions":["如何评估加速器和 TEE 的新型侧信道？","如何建立硬件到云服务的端到端信任链？"]},
+  {"id":"iot_cps","name":"IoT、CPS、机器人与汽车","color":"#4f46e5","keywords":["IoT","robotics","UAV","automotive","CPS","firmware"],"questions":["如何在物理约束下进行安全验证和取证？","如何处理异构设备的长期更新与供应链风险？"]},
+  {"id":"measurement","name":"测量、实证与 SoK","color":"#64748b","keywords":["measurement","empirical","SoK","survey","ecosystem"],"questions":["如何把可复现实证变成研究基础设施？","如何统一不同会议和系统之间的评价口径？"]}
+]

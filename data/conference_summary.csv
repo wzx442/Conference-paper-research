@@ -1,0 +1,9 @@
+conference,year,accepted_count,count_status,confidence,cycle_scope,source_url,notes
+CCS,2025,316,official_page_parsed,medium,"First Cycle; Second Cycle",https://www.sigsac.org/ccs/CCS2025/accepted-papers/,"当前官方页面可见标题解析结果，需复核是否包含全部动态内容"
+CCS,2026,486,official_page_parsed,high,"First Cycle; Second Cycle",https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html,"官方 accepted papers 页面解析"
+NDSS,2025,211,official_page_parsed,medium,"Summer Cycle; Fall Cycle",https://www.ndss-symposium.org/ndss2025/accepted-papers/,"官方页面 h2 标题解析"
+NDSS,2026,265,official_page_stated,high,"Summer Cycle; Fall Cycle",https://www.ndss-symposium.org/ndss2026/accepted-papers/,"页面明确显示 113 + 152"
+IEEE S&P,2025,255,official_page_parsed,medium,"Cycle 1; Cycle 2",https://www.sp2025.ieee-security.org/accepted-papers.html,"按 aria-expanded 论文条目解析"
+IEEE S&P,2026,254,official_page_parsed,medium,"Cycle 1; Cycle 2",https://sp2026.ieee-security.org/accepted-papers.html,"按 aria-expanded 论文条目解析，另有 1 条历史 cycle 信息"
+USENIX Security,2025,407,official_message_stated,high,"Cycle 1; Cycle 2",https://www.usenix.org/conference/usenixsecurity25/technical-sessions,"官方 message PDF 披露 accepted 总量"
+USENIX Security,2026,362,cycle_estimate,low,"Cycle 1; Cycle 2",https://www.usenix.org/conference/usenixsecurity26/technical-sessions,"基于 Cycle 1/2 AE 页面和官方 CFP 的当前估计，待正式列表复核"
